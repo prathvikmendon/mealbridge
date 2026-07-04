@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - MealBridge</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f5f7fa;
+      color: #000000;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    header {
+      background: linear-gradient(90deg, #0056b3, #0093c4);
+      color: #fff;
+      padding: 15px 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #ffe082;
+    }
+
+    .login-btn {
+      background: #fff;
+      color: #0056b3;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    .login-btn:hover {
+      background: #ffe082;
+      color: #002b5b;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 50px;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #0056b3;
+      margin-top: 30px;
+      font-size: 32px;
+    }
+
+    form {
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-top: 10px;
+      color: #222;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #0056b3;
+      box-shadow: 0 0 5px rgba(0, 86, 179, 0.3);
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #0056b3, #0093c4);
+      color: white;
+      font-weight: 600;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #003f91;
+    }
+
+    .contact {
+      max-width: 400px;
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      height: 440px;
+    }
+
+    .contact h3 {
+      color: #0056b3;
+      font-size: 24px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .contact p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    .contact p span {
+      color: #0056b3;
+      font-weight: 600;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #0056b3, #0093c4);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+
+      main {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      form,
+      .contact {
+        width: 90%;
+      }
+
+      h2 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header role="banner">
+    <div class="navbar">
+      <div class="logo">
+        <h1 aria-label="MealBridge Logo">🍽️ MealBridge</h1>
+      </div>
+      <nav aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="view_requests.html">View Donations</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+        <a href="login.html" class="login-btn" aria-label="Login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <h2 id="contact-heading">Contact Us</h2>
+
+  <main role="main" aria-labelledby="contact-heading">
+
+    <section>
+      <form aria-labelledby="contact-heading">
+        <label for="name" aria-label="Enter your full name">Your Name:</label>
+        <input type="text" id="name" name="name" required aria-required="true" />
+
+        <label for="email" aria-label="Enter your email address">Email Address:</label>
+        <input type="email" id="email" name="email" required aria-required="true" />
+
+        <label for="message" aria-label="Enter your message">Your Message:</label>
+        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+
+        <button type="submit" aria-label="Submit message">Submit</button>
+      </form>
+    </section>
+
+    <aside class="contact" aria-label="MealBridge contact information">
+      <h3>Contact Information</h3>
+      <p>📍 <span>Bejai, Mangalore, India</span></p>
+      <p>📞 <span>+91 6282422584</span></p>
+      <p>✉️ <span>contact@mealbridge.org</span></p>
+      <p>🕒 Available: Mon - Sat (9AM - 6PM)</p>
+    </aside>
+
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 MealBridge | Connecting Food Donors with Orphanages</p>
+  </footer>
+
+</body>
+</html>
